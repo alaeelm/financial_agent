@@ -18,7 +18,7 @@ This project uses advanced AI agents to search the web, analyze financial data, 
 Install all dependencies with:
 
 ```
-pip install  duckduckgo-search yfinance agno python-dotenv
+pip install -r requirement.txt
 ```
 
 ## Usage
