@@ -1,0 +1,4 @@
+agno
+duckduckgo-search
+yfinance
+python-dotenv
